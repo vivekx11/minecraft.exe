@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════
-   MiniCraft – Advanced script.js
+   MiniCraft __ Advanced script.js
 ═══════════════════════════════════════ */
 
 /* ── Loader ── */
